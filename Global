@@ -1,0 +1,15 @@
+Internet
+   ↓
+Cloudflare (DNS público)
+   ↓
+
+──────────────
+
+Tailscale
+   ↓
+DNS interno (Unbound/CoreDNS)
+   ↓
+Servicios:
+- passbolt
+- nextcloud
+- stirlingpdf
